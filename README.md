@@ -4,7 +4,11 @@ This repository is the publishing home and catalog for packages maintained by th
 
 ## Package catalog
 
-The catalog is awaiting its first official package release.
+| Package | Install | Puddi | Target |
+| --- | --- | --- | --- |
+| [Puddi Web v0.1.0](https://github.com/puddi-lang/puddi-web/releases/tag/v0.1.0) | `pud add github.com/puddi-lang/puddi-web@0.1.0` | v0.1.2 | `browser` |
+
+Puddi Web provides Fetch, URLs and history, namespaced browser storage, and DOM form helpers. Pair the package with the host adapter from the same release. [Setup and runnable example](https://github.com/puddi-lang/puddi-web#readme)
 
 ## Installing a package
 
